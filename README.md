@@ -1,8 +1,50 @@
-# Recall AI — Smart Flashcards
+<div align="center">
+  <img src="docs/banner.svg" alt="Recall AI — turn any topic into a study habit" width="100%" />
+  <h1>🧠 Recall AI</h1>
+  <p>
+    <strong>Turn any topic into a study habit.</strong><br />
+    AI flashcards, spaced repetition, quizzes and an on-card tutor — local-first, no account, no backend.
+  </p>
+  <p>
+    <img alt="React 19" src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" />
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" />
+    <img alt="Vite 8" src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" />
+    <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?logo=tailwindcss&logoColor=white" />
+    <img alt="Local-first" src="https://img.shields.io/badge/local--first-100%25-8B5CF6" />
+  </p>
+  <p>
+    <a href="#-quick-start"><strong>⚡ Quick start</strong></a> ·
+    <a href="#-screenshots"><strong>📸 Screenshots</strong></a> ·
+    <a href="#-ai-configuration"><strong>🔌 AI setup</strong></a>
+  </p>
+</div>
 
-An AI-powered study app that turns a topic or your own notes into a flashcard deck, then keeps you reviewing with spaced repetition, quizzes and an on-card AI tutor. Everything runs in the browser — no backend, no account.
+> [!TIP]
+> **Stop rereading. Start recalling.** Paste a topic or your notes and Recall AI builds a deck, schedules every card with SM-2, quizzes you, and explains the hard parts on demand — powered by any OpenAI-compatible model.
 
-## Features
+## 📸 Screenshots
+
+| 📊 Dashboard | 🎴 Study mode |
+| :---: | :---: |
+| ![Dashboard](docs/screenshots/dashboard-light.png) | ![Study mode](docs/screenshots/study-answer.png) |
+| 🧪 **Quiz mode** | 🌙 **Dark mode** |
+| ![Quiz mode](docs/screenshots/quiz.png) | ![Dark dashboard](docs/screenshots/dashboard-dark.png) |
+
+<p align="center">
+  <img src="docs/screenshots/mobile.png" width="270" alt="Recall AI dashboard on a phone" />
+  <br />
+  <sub>Responsive down to a 390 px viewport — study on the bus, not just at your desk.</sub>
+</p>
+
+## ✨ Why Recall AI?
+
+- 🎯 **Active recall, not rereading** — every card forces you to retrieve the answer before you rate it.
+- 🧠 **SM-2 spaced repetition** — cards come back right before you'd forget them, not on a fixed schedule.
+- 🤖 **Your model, your key** — works with OpenAI, FreeLLMAPI, OpenRouter, Groq or any OpenAI-compatible endpoint.
+- 🔒 **Private by default** — decks, reviews and keys live in your browser's localStorage.
+- ⚡ **Zero setup** — no sign-up, no database, no server. Open the page and start studying.
+
+## 🚀 Features
 
 - **AI deck generation** from a topic or pasted notes — 5, 10, 15 or 20 cards at Beginner, Intermediate or Advanced difficulty.
 - **3D flip study mode** with keyboard shortcuts and a simplified SM-2 scheduler.
@@ -15,11 +57,11 @@ An AI-powered study app that turns a topic or your own notes into a flashcard de
 - **Dark and light themes** that persist between sessions.
 - **Responsive layout** tested down to a 390 px mobile viewport.
 
-## Tech stack
+## 🛠️ Tech stack
 
 React 19 · TypeScript · Vite 8 · Tailwind CSS v4 (`@tailwindcss/vite`) · lucide-react · localStorage
 
-## Getting started
+## ⚡ Quick start
 
 Requires Node.js 20+.
 
@@ -39,7 +81,7 @@ npm run preview
 
 `npm run build` runs a strict TypeScript check first, so a broken build fails loudly.
 
-## AI configuration
+## 🔌 AI configuration
 
 Open the gear icon in the header and fill in:
 
@@ -57,7 +99,7 @@ The **Test** button sends a tiny ping using the draft settings before you save.
 
 If no API key is set (or a request fails), the app still works: deck generation explains what to fix, quizzes fall back to your cards, and the tutor shows the setup prompt.
 
-## Using the app
+## 🎓 Using the app
 
 1. **Create a deck** — click *Generate a deck*, pick a topic or notes, card count and difficulty. You can also create a blank deck and add cards manually.
 2. **Study** — open a deck and press **Study**. Flip with a click or `Space`, then rate recall with `1`–`4`. Due counts update as you go.
@@ -65,7 +107,7 @@ If no API key is set (or a request fails), the app still works: deck generation 
 4. **Manage cards** — edit text or hints, delete cards, or reset a deck's progress.
 5. **Import/export** — use the buttons on the dashboard or in a deck. Imported decks are validated and normalized, so hand-edited JSON is fine.
 
-### Keyboard shortcuts
+### ⌨️ Keyboard shortcuts
 
 | Key | Action |
 | --- | --- |
@@ -73,7 +115,7 @@ If no API key is set (or a request fails), the app still works: deck generation 
 | `1` / `2` / `3` / `4` | Again / Hard / Good / Easy |
 | `Escape` | Close a modal |
 
-## Spaced repetition
+## 🧠 Spaced repetition
 
 Each card stores an ease factor, interval, repetition count and next-review timestamp.
 
@@ -84,7 +126,7 @@ Each card stores an ease factor, interval, repetition count and next-review time
 
 Only cards whose `nextReview` has passed are shown in a normal study session; choose *Study all* when you want to review ahead. The dashboard streak counts consecutive days with at least one rated card.
 
-## Local data
+## 🔐 Local data
 
 All state lives in localStorage under:
 
@@ -94,7 +136,7 @@ All state lives in localStorage under:
 
 Use **Export all decks** for a backup before clearing browser data. Import accepts either a single deck object or `{ "decks": [...] }`.
 
-## Project structure
+## 📁 Project structure
 
 ```
 .
@@ -121,7 +163,7 @@ Use **Export all decks** for a backup before clearing browser data. Import accep
 └── dist/                      # Production build output
 ```
 
-## Notes
+## 📝 Notes
 
 - AI-generated content can be wrong; verify important facts.
 - The default FreeLLMAPI URL and model are editable in Settings — use whichever OpenAI-compatible router and model you have access to.

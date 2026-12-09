@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Recall AI — turn any topic into a study habit with AI flashcards, spaced repetition, quizzes and an on-card tutor.">
+  <defs>
+    <linearGradient id="bgGlowA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4338CA" stop-opacity="0.55" />
+      <stop offset="0.55" stop-color="#312E81" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#020617" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="bgGlowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1" />
+      <stop offset="1" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="headlineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C4B5FD" />
+      <stop offset="1" stop-color="#F0ABFC" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" />
+      <stop offset="1" stop-color="#F5F3FF" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#818CF8" stroke-width="1" stroke-opacity="0.07" />
+    </pattern>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#020617" flood-opacity="0.45" />
+    </filter>
+    <filter id="chipShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#020617" flood-opacity="0.4" />
+    </filter>
+    <style>
+      .sans { font-family: Inter, 'Segoe UI', Arial, sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 3.2px; }
+      .chipText { font-size: 14px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="#060A18" />
+  <rect width="1280" height="640" fill="url(#grid)" />
+  <ellipse cx="180" cy="70" rx="620" ry="440" fill="url(#bgGlowA)" />
+  <ellipse cx="1120" cy="560" rx="480" ry="380" fill="url(#bgGlowB)" />
+  <circle cx="1180" cy="90" r="2" fill="#C4B5FD" opacity="0.8" />
+  <circle cx="1215" cy="150" r="1.5" fill="#A5B4FC" opacity="0.6" />
+  <circle cx="660" cy="560" r="2" fill="#F0ABFC" opacity="0.55" />
+  <path d="M74 500 l0 0" stroke="none" />
+
+  <!-- Logo -->
+  <g transform="translate(80,58)">
+    <rect width="58" height="58" rx="17" fill="url(#logoGrad)" />
+    <g transform="translate(11,11) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2 22 7 12 12 2 7z" />
+      <path d="m2 12 10 5 10-5" />
+      <path d="m2 17 10 5 10-5" />
+    </g>
+  </g>
+  <text x="154" y="86" class="sans" font-size="27" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Recall AI</text>
+  <text x="155" y="107" class="sans eyebrow" fill="#818CF8">FLASHCARDS THAT THINK</text>
+
+  <!-- Headline -->
+  <text x="79" y="226" class="sans" font-size="63" font-weight="800" fill="#F8FAFC" letter-spacing="-1.8">Turn any topic into a</text>
+  <text x="79" y="298" class="sans" font-size="63" font-weight="800" fill="url(#headlineGrad)" letter-spacing="-1.8">study habit.</text>
+  <text x="80" y="350" class="sans" font-size="19" fill="#C7D2FE">AI flashcards, spaced repetition, quizzes and an on-card tutor.</text>
+  <text x="80" y="378" class="sans" font-size="19" fill="#A5B4FC">Everything runs in your browser — no account, no server.</text>
+
+  <!-- Feature chips -->
+  <g class="sans chipText">
+    <g>
+      <rect x="80" y="414" width="158" height="38" rx="19" fill="#312E81" fill-opacity="0.45" stroke="#818CF8" stroke-opacity="0.4" />
+      <text x="159" y="438" text-anchor="middle" fill="#E0E7FF">AI deck builder</text>
+    </g>
+    <g>
+      <rect x="248" y="414" width="166" height="38" rx="19" fill="#312E81" fill-opacity="0.45" stroke="#818CF8" stroke-opacity="0.4" />
+      <text x="331" y="438" text-anchor="middle" fill="#E0E7FF">Spaced repetition</text>
+    </g>
+    <g>
+      <rect x="424" y="414" width="112" height="38" rx="19" fill="#312E81" fill-opacity="0.45" stroke="#818CF8" stroke-opacity="0.4" />
+      <text x="480" y="438" text-anchor="middle" fill="#E0E7FF">Quiz mode</text>
+    </g>
+    <g>
+      <rect x="546" y="414" width="106" height="38" rx="19" fill="#312E81" fill-opacity="0.45" stroke="#818CF8" stroke-opacity="0.4" />
+      <text x="599" y="438" text-anchor="middle" fill="#E0E7FF">AI tutor</text>
+    </g>
+  </g>
+
+  <!-- Tech + footnote -->
+  <text x="80" y="505" class="sans" font-size="14" font-weight="600" fill="#818CF8">React 19  ·  TypeScript  ·  Vite  ·  Tailwind CSS</text>
+  <text x="80" y="552" class="sans" font-size="13" fill="#64748B">Open source  ·  local-first  ·  your API keys stay in your browser</text>
+
+  <!-- Flashcard stack -->
+  <g transform="rotate(-9 980 290)">
+    <rect x="742" y="166" width="430" height="270" rx="28" fill="#1E1B4B" stroke="#4C1D95" stroke-width="2" />
+    <text x="778" y="218" class="sans" font-size="12" font-weight="700" letter-spacing="2" fill="#A78BFA">ANSWER</text>
+    <text x="778" y="262" class="sans" font-size="23" font-weight="700" fill="#E9D5FF">Plants turn light, water and CO₂</text>
+    <text x="778" y="294" class="sans" font-size="23" font-weight="700" fill="#E9D5FF">into glucose and oxygen.</text>
+    <text x="778" y="338" class="sans" font-size="14" fill="#A78BFA">Hint: light in, sugar out.</text>
+  </g>
+
+  <g filter="url(#cardShadow)" transform="rotate(-3 960 290)">
+    <rect x="752" y="132" width="438" height="284" rx="28" fill="url(#cardGrad)" />
+    <rect x="752" y="132" width="438" height="284" rx="28" fill="none" stroke="#DDD6FE" stroke-width="2" />
+    <rect x="784" y="164" width="116" height="30" rx="15" fill="#EEF2FF" />
+    <text x="842" y="184" class="sans" font-size="11" font-weight="800" letter-spacing="1.8" text-anchor="middle" fill="#4F46E5">QUESTION</text>
+    <text x="1158" y="184" class="sans" font-size="13" text-anchor="end" fill="#94A3B8">Card 1 of 6</text>
+
+    <text x="786" y="266" class="sans" font-size="37" font-weight="800" fill="#0F172A" letter-spacing="-0.8">What is</text>
+    <text x="786" y="312" class="sans" font-size="37" font-weight="800" fill="#0F172A" letter-spacing="-0.8">photosynthesis?</text>
+
+    <line x1="784" y1="344" x2="1158" y2="344" stroke="#E2E8F0" stroke-width="1.5" />
+
+    <g transform="translate(786,367)">
+      <path d="M8 1a5 5 0 0 0-5 5c0 3.5 5 9 5 9s5-5.5 5-9a5 5 0 0 0-5-5z" fill="none" stroke="#64748B" stroke-width="1.7" />
+      <circle cx="8" cy="6" r="1.6" fill="#64748B" />
+    </g>
+    <text x="810" y="382" class="sans" font-size="13" font-weight="600" fill="#64748B">Hint</text>
+    <text x="1158" y="382" class="sans" font-size="13" text-anchor="end" fill="#94A3B8">Tap or press Space</text>
+  </g>
+
+  <!-- Floating stat pills -->
+  <g filter="url(#chipShadow)">
+    <rect x="694" y="84" width="146" height="42" rx="21" fill="#0F172A" stroke="#4F46E5" stroke-opacity="0.7" />
+  </g>
+  <g transform="translate(714,95)">
+    <rect x="0" y="1" width="18" height="18" rx="4" fill="none" stroke="#38BDF8" stroke-width="1.8" />
+    <line x1="0" y1="7" x2="18" y2="7" stroke="#38BDF8" stroke-width="1.8" />
+    <line x1="5" y1="-2" x2="5" y2="3" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="13" y1="-2" x2="13" y2="3" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <text x="744" y="111" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">9 due today</text>
+
+  <g filter="url(#chipShadow)">
+    <rect x="1052" y="466" width="164" height="42" rx="21" fill="#0F172A" stroke="#F97316" stroke-opacity="0.55" />
+  </g>
+  <g transform="translate(1072,477)">
+    <path d="M9 0c1 4-3 5-3 9a3 3 0 0 0 6 0c0-2 1-3 1-3s3 3 3 6a7 7 0 1 1-14 0C2 7 6 5 9 0z" fill="#F97316" />
+  </g>
+  <text x="1102" y="493" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">5 day streak</text>
+
+  <!-- Sparkles -->
+  <path d="M694 470l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#A78BFA" opacity="0.65" />
+  <path d="M1230 300l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#F0ABFC" opacity="0.6" />
+</svg>
