@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="description"
+      content="Recall AI turns any topic or study notes into smart flashcards with spaced repetition, quizzes and an AI tutor."
+    />
+    <title>Recall AI — Smart Flashcards</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a light flash.
+      try {
+        var saved = JSON.parse(localStorage.getItem('recall.settings.v1') || '{}');
+        if (saved && saved.darkMode) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/main.tsx"></script>
+  </body>
+</html>
