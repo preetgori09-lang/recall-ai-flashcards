@@ -56,7 +56,8 @@
 - **Dashboard** — deck search, due counts, daily streak and study/quiz shortcuts.
 - **Dark and light themes** that persist between sessions.
 - **Responsive layout** tested down to a 390 px mobile viewport.
-
+We also have a site!
+https://recall-ai-flashcards.vercel.app/
 ## 🛠️ Tech stack
 
 React 19 · TypeScript · Vite 8 · Tailwind CSS v4 (`@tailwindcss/vite`) · lucide-react · localStorage
